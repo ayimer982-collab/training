@@ -1,0 +1,517 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+   
+ 
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+  
+}
+.container{
+  display: grid;
+  
+  grid-template-rows: 100px 1fr 1fr;
+  min-height: 100vh;
+ background: linear-gradient(45deg, rgb(124, 6, 108), #aaaac2, rgb(3, 73, 73));
+}
+/** head**/
+.head{
+  display: flex;
+ min-height: 100px;
+ max-height: 100vh;
+ text-align: left;
+  border: 2px solid grey;
+  border-bottom: none;
+  border-right: none;
+  border-left: none;
+  border-radius: 6px;
+  border-width: 8px;
+  border-color: rgb(63, 12, 12);
+  background: linear-gradient(135deg, rgb(60, 60, 228), rgb(92, 35, 197), rgb(13, 17, 218), #0f6785ef, blue );
+  }
+  .portifolio{
+    height: auto;
+    display: flex;
+  }
+  .h1{
+  text-align: left;
+    color: white;
+  }
+    .portifolio img{
+      width: 120px;
+      filter: brightness(200);
+  margin-right: 50%;
+ object-fit: cover;
+ display: flex;
+ }
+/**** Links ****/
+.head a{
+  text-decoration: none;
+  margin: 20px;
+  padding: 10px;
+color: white;
+font-weight: bold;
+transition: all 0.3s ease ;
+}
+.two{
+  display: grid;
+}
+a:hover{
+  position: relative;
+  color: rgb(133, 132, 136);
+  font-weight: bold;
+text-decoration: underline;
+text-decoration-color: rgb(243, 241, 241);
+transform: translateX(-4px);
+ 
+}
+/***** DROPDOWN MENU ****/
+#menu{
+  padding: 2px;
+  position: relative;
+  border: none;
+  border-radius: 6px;
+  min-width: 32%;
+  max-width: 33%;
+  height: auto;
+  background: hsl(180, 1%, 58%);
+ overflow: hidden;
+  display: none;
+  z-index: 999;
+}
+#dropDown{
+  display: block;
+  margin-top: 10px;
+  background-color: rgb(48, 29, 4);
+  border-radius: 4px;
+  border: none;
+  scrollbar-width: none;
+   overflow-y: auto;
+  overflow-x: hidden;
+}
+#dropDown a{
+  position: ;
+  width: 30%;
+  text-decoration: none;
+  color:white;
+  margin: 4px;
+ 
+}
+#dropDown a:hover{
+  background: rgb(95, 90, 90);
+  text-decoration: underline;
+}
+#closeMenu{
+  position: absolute;
+  top: -20px;
+  right: 1px;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  background: none;
+  border: none;
+}
+#closeMenu:hover{
+  color: red;
+}
+
+
+/*****  ROWS *****/
+.row1{
+  top: 0;
+  padding: 2px;
+  display: grid;
+ border: none;
+ border-radius: 12px;
+ grid-template-columns: 1fr 1fr;
+ background: linear-gradient(310deg, pink, aqua, rgb(238, 232, 238), rgb(226, 240, 240));
+}
+.column1{
+  display: grid;
+  text-align: center;
+ border-radius: 6px;
+  border: none;
+  }
+  /*** about**/
+  .amare::first-letter{
+    color: blueviolet;
+  }
+  
+  h1{
+  color: blue;
+  font-family: 'Times New Roman', Times, serif;
+}
+p{
+  font-size: 12px;
+}
+button{
+  margin: 10px;
+  
+}
+#viewProject{
+  position: relative;
+   color: white;
+  border: none;
+  background-color: rgb(80, 107, 231);
+  border-radius: 5px;
+  width: 100px;
+  padding: 3px;
+}
+#viewProject:hover{
+  background-color: blue;
+}
+#downloadCV{
+  position: relative;
+  text-decoration: none;
+  color: white;
+  border: none;
+  background-color: rgb(80, 107, 231);
+  border-radius: 5px;
+  width: 100px;
+  padding: 3px;
+}
+#downloadCV:hover{
+  background-color: darkgreen;
+}
+
+.column2{
+  display: flex;
+  border-radius: 10px 6px; 
+  border-bottom-right-radius: 40px;
+   border: none;
+}
+.imageSize{
+  height: 100%;
+  width: 100%;
+}
+img{
+  min-width: 35%;
+ width: 100%;
+border-radius: 5%;
+ height: 100%;
+ max-height: 300px;
+ object-fit: cover;
+ display: block;
+}
+
+
+/***  Row 2 ***/
+.row2{
+  top: 0;
+  background: linear-gradient(203deg, azure);
+  padding: 1px;
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+}
+ /** Skills ***/
+.skill{
+  text-align: center;
+   gap: 2px;
+   border-radius: 5px;
+  background-color: azure;
+ 
+}
+.skillist{
+ justify-content: center;
+display: flex;
+}
+
+.skillist li{
+  list-style-type: none;
+  border: 1px solid mediumvioletred;
+  width: 100px;
+  min-height: 40px;
+  margin: 10px;
+ 
+}
+.html li{
+  padding: 3px;
+  display: inline-block;
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(192, 192, 129);
+   box-shadow: 0px 1px 0px 2px #0505b6;
+}
+.html li:hover{
+   cursor: pointer;   
+}
+.database li{
+   padding: 3px;
+   border: none;
+  border-radius: 6px;
+  background-color: rgb(192, 192, 129);
+   box-shadow: 0px 1px 0px 2px #7316b1;
+}
+.database li:hover{
+  cursor: pointer;
+}
+/*** Academic ***/
+.academic{
+  border-radius: 5px;
+  background-color: rgb(168, 116, 116);
+}
+/*** row 3 ***/
+.row3{
+   display: grid;
+  border: none;
+  background: none;
+  border-radius: 12px;
+  grid-template-columns: 1fr 1fr;
+    background: linear-gradient(110deg,white, rgb(85, 121, 145));
+}
+.column3{
+  margin-right: 4px;
+  display: grid;
+  text-align: center;
+   border-radius: 4px;
+  border: none;
+  
+}
+.column3 h1{
+  text-align: center;
+   color: saddlebrown;   
+}
+.buttons{
+   display: inline;
+  border: none;
+  background: none;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 12px;
+}
+.buttons button{
+  border: 1px solid brown;
+  border-radius: 6px;
+  border-top: none;
+  border-width: 2px;
+  width: 90px;
+  height: 50px;
+  box-shadow: 0px 1px 0px 2px deepskyblue;
+   cursor:pointer;
+}
+.column4{
+  
+  display: grid;
+  margin-left: 6px;
+  border-radius: 4px;
+  border: none;
+}
+/** sub format of column 4 **/
+.adresform{
+  display: flex;
+  }
+  .adress{
+    margin: 10px;
+  }
+ .form{
+  text-align: center;
+   margin-left: 15px;
+ }  
+ input{
+  text-align: center;
+  border: none;
+  width: 160px;
+  height: 20px;
+  border-radius: 2px;
+ }
+ input:hover{
+  background-color: burlywood;
+ }
+ /** input #{
+  border: none;
+  background-color: rgb(194, 190, 190);
+ } ***/
+ #textarea:hover{
+   border: 2px solid green;
+ }
+#sendComment{
+
+  border: none;
+  width: 80px;
+  height: auto;
+  background-color: chocolate;
+  color: black;
+  border-radius: 5px;
+  box-shadow: 1px 3px 5px 0px;
+}
+#sendComment:hover{
+  background-color: darkgreen;
+}
+
+/**** Alert Box of Comment ***/
+#amaresAlert{
+  position: relative;
+  display: none;
+  border-radius: 5px;
+  border-width: 2px;
+  border: 1px solid brown;
+  width: 130px;
+  height: auto;
+  background-color: hwb(196 22% 10%);
+  box-shadow: 1px 3px 5px 0px rgb(0, 255, 128);
+}
+
+#amaresAlert h4{
+  color: blue;
+  font-weight: bold;
+}
+#amaresAlert p{
+  color: green;
+  font: bold;
+}
+#amaresAlert button{
+  position: absolute;
+  width: 10px;
+  top: -10px;
+  right: 0px;
+  border: none;
+  background: none;
+  color: white;
+}
+#amaresAlert button:hover{
+  background: red;
+  border: nonr;
+}
+
+/** chanel ****/
+.chanel a{
+  color: black;
+  text-decoration: none;
+  margin: 10px;
+}
+.chanel a:hover{
+  font-weight: normal;
+  border-radius: 5px;
+  border-bottom: 2px solid navy;
+  border-left: 1px solid violet;
+   background-color: cornflowerblue;
+
+}
+
+/****  FOOTER ***/
+.footer{
+  text-align: center;
+  color: white;
+  padding: 3px;
+  min-height: 5vh;
+  background: linear-gradient(135deg, rgb(32, 51, 228), rgb(88, 88, 221), hsl(240, 73%, 55%)  );
+}
+
+
+/***** Mobile view  *****/
+@media (max-width=600px){
+  .container{
+    grid-template-columns: 1fr;
+  }
+  img{
+    max-width: 100%;
+  }
+}
+
+/********* PROJECT LAYOUT *********/
+
+#projectPage{
+ width: 70%;
+ margin: 40px;
+  max-width: 610px;
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: #079ca7b3;
+    justify-content: center;
+    align-items: center;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+#projectPage header p{
+  text-align: center;
+  top: -10;
+  color: white;
+  background: #079ca7b3;
+  width:auto;
+}
+#page{
+margin: 5px;
+  margin-top: 10px;
+  width: 96%;
+   max-width: 600px;
+   height: 75vh;
+  background-color: azure;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.projectPage img{
+  width: 600px;
+  height: auto;
+  object-fit: cover;
+  padding: 5px;
+}
+#projectTitle{
+   display: flex;
+}
+
+#overplayProject{
+    background: white;
+}
+
+
+#closeButton{
+  position: absolute;
+ right: 22px;
+ top: -10px;
+  font-size: 24px;
+  color: white;
+  border: none;
+  width: 20px;
+  background: none;
+}
+#closeButton:hover{
+  background-color: red;
+}
+
+/****  Project one ****/
+#overplayProjectOne{
+  padding: 5px;
+  margin-top: 5px;
+  text-align: center;
+  background: rgb(237, 240, 58);
+}
+#usedTools{
+  background: linear-gradient(345deg, #339, rgba(94, 94, 201, 0.267), hsl(240, 66%, 57%), #585151, #333);
+}
+#usedTools li{
+  margin: 10%;
+  display: inline;
+}
+
+/****  Project two ****/
+#overplayProjectTwo{
+  padding: 5px;
+  color: hsla(276, 78%, 39%, 0.055);
+  background: rgb(113, 115, 228);
+}
+
+/****  Project three ****/
+#projectThree{
+  padding: 5px;
+  text-align: center;
+  background: rgba(226, 180, 180, 0.849);
+}
+#projectFour{
+  padding: 5px;
+  text-align: center;
+   background: rgba(134, 224, 31, 0.849);
+}
+
+
+
+
+
+
+

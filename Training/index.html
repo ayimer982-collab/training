@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+  <head lang="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portifolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+   
+   
+    <!--- CONTAINER --->
+    <div class="container">
+      <div class="head">
+       <div class="portifolio"> 
+        <img src="https://uploads.onecompiler.io/454wg5rqu/45bdwp54v/am.png" alt="logo" width="100" height="100" />
+       </div>
+       <h1 class="h1">Personal Portifolio</h1>
+       <nav class="nave"> 
+        <a id="Home" href="#">Home</a>
+         <a id="program" href="#" onclick="showProgram()">Programs</a>
+          <a id="education" href="#" onclick="showTutore()">Education</a>
+           <a id="more" href="#" onclick="showMore()">More</a>
+           <!--- Drop down menu --->
+    <div id="menu">
+      <button id="closeMenu" type="submit" onclick="closeMenu()">&times;</button>
+      <div id="dropDown">
+        <div class="subClass">
+        <a href="#" onclick="showAcademic()">Academic</a>            
+        <a href="#">Journey</a>       
+          <a href="#">Achivement</a>
+           <a href="#">Cirtificates</a>
+            <a href="#">Related</a>
+      </div>
+    </div>
+    
+  </nav>
+
+  
+
+  </div>
+
+<!--- ROWS -->
+
+      <div class="row1">
+        <div class="column1">
+         <div>
+          <p header>welcome</p>
+          <h1 class="amare">Amare Yimer</h1>
+          <p class="discription">I build an enteractive websitew and portifolio.</p>
+         </div>
+          <div>
+          <button id="viewProject" type="submit" onclick="viewProject()"><⁄>view project</button>
+          <a id="downloadCV" href="https://uploads.onecompiler.io/454wg5rqu/45bdwp54v/a53c3c36-1c1b-41d8-ab87-a3ddc31e9293.png
+" onclick="downloadCv()"><strong>⇣</strong> downlod CV</a>
+          </div>
+        </div>
+        <div class="column2">
+          <div class="head2">
+          <h1>Website & Database</h1>
+          </div>
+          <div class="imageSize">
+             <img src="https://uploads.onecompiler.io/454wg5rqu/45a8guv5c/photo_5802958089639104263_y.jpg" alt="amare" width="220" height="170"/>
+          </div>         
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="skill">
+          <h1>Skills</h1>
+          <div class="skillist">
+          <div class="html">
+          
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JvaScript</li>
+          </div>
+          <div class="database">
+          <li>Database</li>
+          <li>Microsoft Office</li>
+          </div>
+          </div>
+        </div>
+        <div class="academic">
+          <h1>Current Academic level</h1>
+        </div>
+      </div>
+
+      <div class="row3">
+       <div class="column3">
+          <h1>projects</h1>
+          <p>those projects are my lobour works</p>
+          <div class="buttons">                    
+          <button type="submit" title="Click view project to visit project one.">project 1</button>
+          <button type="submit"  title="Click view project to visit project two.">project 2</button>
+          <button type="submit"  title="Click view project to visit project three.">project 3</button>
+          <button type="submit"  title="Click view project to visit project four.">project 4</button>
+          <button type="submit"  title="Click view project to visit project five.">project 5</button>
+         </div>
+        </div>
+        <!-- fourth column -->
+        <div class="column4">
+          <h1 class="cont">Contact  Me</h1>
+          <!-- Adress and form -->
+          <div class="adresform">
+           <div class="adress">
+          <h5>Find me👇</h5>
+          <p>Let`s work together!</p>
+         
+          📧 ayimenr982@gmail.com<br>
+          📞 +251944473641<br>
+          🏛 Wollo Ethiopia<br><br>
+          </div>
+          <div class="form">
+            <form onsubmit="return false;">
+              <h6>If you have some idea visit bellow.</h6>
+              <input type="email" name="email" id="email" placeholder="Enter your email" required/ title="Enter vald email."><br><br>
+              <textarea name="textarea" id="textarea" rows="4" cols="20" pattern="[A-Za-z]{0-9}" title="10-100 words only!"></textarea><br>
+              <button id="sendComment" type="submit" onclick="submitComment()" title="Thanks for your opnion">Send</button>
+            </form>
+          </div>
+          </div>
+        
+          <!-- contact chanel -->
+          <div class="chanel">
+         <a href="#">Telegram</a>
+         <a href="#">Wathsap</a>
+         <a href="#">LinkedIn</a>
+         <a href="#">Youtube</a>  
+          </div>              
+        </div>
+      </div>
+
+      <!--- Alert Box --->
+      <!-- <div id="amaresAlert">
+        <button type="submit" onclick="closeAlert()">&times;</button>
+        <h4>Amare Yimer</h4>
+        <p>Thsnk You! for your opnion.</p>
+
+      </div> -->
+    <!-------   THE OVERLAY PAGE ---------->
+    
+    <div id="projectPage">
+      <header><p>project one</p><button id="closeButton" onclick="closeButton()">×</button></header>
+    <div id="page">
+        <!--- Project one --->
+    <div id="overplayProjectOne">
+       <h1>Project one</h1>
+      <img src="https://uploads.onecompiler.io/454wg5rqu/45bdwp54v/c879aea5-fa4e-484f-9340-99ae9b220da4.png" alt="Student management system" />
+      <p>this project takes three consicuitive months to completed.</p>
+     <ul id="usedTools"> 
+      <li>HTML</li><li>CSS</li>
+      <li>POSTGREE</li>JS<li>REACT</li>
+      <li>GITHUB</li>DATABASE<li>AQL</li>
+      </ul>
+    </div>
+<!--- Project two --->
+<div id="overplayProjectTwo">
+   <h1>project two</h1>
+  <div>
+    <img src="https://uploads.onecompiler.io/454wg5rqu/45bdwp54v/4ed6e73d-5227-4ac9-acee-a0f85dc00c00.png" alt="onlone shoping" />
+    <p>this project takes two months to completed.</p>
+  </div>
+  </div>
+  <!-- project three -->
+  <div id="projectThree">
+    <h1>project 3</h1>
+    <div>
+      <img src="https://uploads.onecompiler.io/454wg5rqu/459u8k6x6/image_1796386160925.png" alt="pro3"  />
+      <p>this is project three. this takes five months to be completed.</p>
+    </div>
+  </div>
+  <!-- project four -->
+  <div id="projectFour">
+    <h1>Project four(4)</h1>
+    <div id="fourImage">
+      <img src="https://uploads.onecompiler.io/454wg5rqu/45bdwp54v/amare.png" alt="" />
+      <p>this is the fourth project</p>
+    </div>
+  </div>
+
+</div>
+    </div> 
+
+
+
+
+
+
+
+
+
+
+<div class="footer">
+    <footer>
+      <p>&copy; 2026 Amare Yimer. University of Gondar Information Technology Student.</p>
+     </footer>
+     </div>
+    </div>
+      <script src="script.js"></script>
+  </body>
+</html>
+
+
+
+
+
